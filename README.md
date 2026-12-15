@@ -16,7 +16,7 @@ The application allows users to:
 The application follows a layered architecture and uses Data Transfer Objects (DTOs) to separate API request/response data from database entities.
 
 **Assignment:** Spring Boot Lab – Group B  
-**Author:** Eshika Kar  
+**Author:** Eshika Kar  (25BCS10028)
 **GitHub Repository:** https://github.com/eshikakarsst/DevConnect-Lab01
 
 ---
@@ -547,4 +547,4 @@ https://github.com/eshikakarsst/DevConnect-Lab01
 **Spring Boot Lab – Group B**  
 **DevConnect – Developer & Project Management API**
 
-Developed by Eshika Kar.
+Developed by Eshika Kar (25BCS10028).
